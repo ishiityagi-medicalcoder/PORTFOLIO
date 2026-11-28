@@ -304,7 +304,7 @@
   };
   show(0);
   /* Pinned like the story: the section holds still while scrolling walks through the lines, then the page moves on */
-  const pinnable = () => !calm && (innerWidth >= 960 ? innerHeight >= 700 : innerHeight >= 560);
+  const pinnable = () => !calm && innerHeight >= 520;
   const bars = $$("i", steps);
   const prog = () => { const r = sec.getBoundingClientRect(); return Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - innerHeight))); };
   const onScroll = () => {
